@@ -1,0 +1,59 @@
+# Flutter/Dart
+*.log
+*.lock
+*.tmp
+*.swp
+*.DS_Store
+*.iml
+*.ipr
+*.iws
+
+# Diretórios de build
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+.idea/
+.gradle/
+android/.gradle/
+android/app/build/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework/
+ios/Flutter/Flutter.podspec
+ios/Flutter/App.framework/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+macos/Flutter/ephemeral/
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+
+# Arquivos gerados pelo Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# Arquivos de configuração do Firebase (não subir chaves)
+lib/firebase_options.dart
+lib/firebase_options.web.dart
+google-services.json
+GoogleService-Info.plist
+
+# Arquivos de ambiente
+.env
+.env.*
+
+# Arquivos de teste gerados automaticamente (opcional)
+test/widget_test.dart
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Arquivos de sistema
+Thumbs.db
