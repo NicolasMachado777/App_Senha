@@ -13,8 +13,6 @@ class MyApp extends StatelessWidget {
     // Esquema de cores baseado em roxo
     final scheme = ColorScheme.fromSeed(
       seedColor: Colors.purple,
-      // Você pode deixar o brilho em claro; se quiser mais contraste, teste dark:
-      // brightness: Brightness.dark,
     );
 
     return ThemeData(
