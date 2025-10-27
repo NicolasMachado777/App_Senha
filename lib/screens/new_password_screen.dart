@@ -139,7 +139,7 @@ if (!mounted) return;
     try {
       await FirebaseFirestore.instance.collection('passwords').add({
         'label': label,
-        'password': generated, // (Para produção, criptografe antes de salvar)
+        'password': generated,
         'userId': uid,
         'createdAt': FieldValue.serverTimestamp(),
       });
